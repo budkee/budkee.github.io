@@ -1,0 +1,23 @@
+<section>
+	<div class="contact-method">
+		<span class="icon solid alt fa-envelope"></span>
+		<h3>Email</h3>
+		<a href="mailto:{{ site.email }}">{{ site.email }}</a>
+	</div>
+</section>
+<section>
+	<div class="contact-method">
+		<span class="icon solid alt fa-phone"></span>
+		<h3>Telefone</h3>
+		<a href="tel:{{ site.phone_number }}">{{ site.phone }}</a>
+	</div>
+</section>
+<section>
+	<div class="contact-method">
+		<span class="icon solid alt fa-home"></span>
+		<h3>Atualmente em</h3>
+		<span>{{ site.work_location }}<br />
+		{{ site.city }}, {{ site.state }}<br />
+		{{ site.country }}</span>
+	</div>
+</section>

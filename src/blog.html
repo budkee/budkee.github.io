@@ -1,9 +1,10 @@
 ---
-title: "Blog | Home"
+title: "escritos | kaeu"
 header_class: "alt"
-logo_text: "Blog"
-logo_subtitle: "on Going.."
-logo_href: "blog.html"
+logo_text: "site"
+logo_subtitle: "kaeu"
+logo_href: "index.html"
+
 ---
 <!DOCTYPE HTML>
 <!--
@@ -29,17 +30,19 @@ logo_href: "blog.html"
 					{% include header-menu.html %}
 
 				<!-- Banner -->
-					<section id="banner" class="major">
+					<section id="banner" class="major" style="background-position: center; height: 100%; background-image: url(images/viagens/granada-3.jpg); height: 100vh;
+											">
 						<div class="inner">
+					
 							<header class="major">
-								<h1>Blog</h1>
+								<h1>Qual é a curiosidade de hoje?</h1>
 							</header>
 							<div class="content">
-								<p>Problemas, dicas, ensaios, entre outros escritos. <br>Aqui compartilho contigo um pouco dos encontros e desencontros que vivencio ao desenvolver meus projetos. <br/></p>
-								<ul class="actions">
-									<li><a href="#one" class="button next scrolly">Últimos posts</a></li>
-								</ul>
+								<p>Aqui compartilho um pouco de tudo que me pertence: escritos que tenho feito sobre a vida e minhas vivências ou devaneios bem articulados, conteúdos que desenvolvi com meus dedinhos ou com auxilio da IA para auxiliar a documentação dos meus estudos.</p>
 							</div>
+							<ul class="actions">
+								<li><a href="#one" class="button next scrolly">Últimos escritos</a></li>
+							</ul>
 						</div>
 					</section>
 
@@ -76,18 +79,6 @@ logo_href: "blog.html"
 								{% endif %}
 							</section>
 
-						<!-- Two -->
-							<section id="two">
-								<div class="inner">
-									<header class="major">
-										<h2>Carreira</h2>
-									</header>
-									<p>Possui experiência de 2 anos com gestão de projetos fundamentados em paradigmas ágeis, tendo utilizado diversas ferramentas para organização de cronogramas, entregáveis, agendamento de reuniões entre outras atividades administrativas que o meio corporativo demanda. Ainda durante esses dois últimos anos, teve a oportunidade de aprender sobre o ambiente de inovação das startups, bem como todo o caráter empreendedor inerente ao ecossistema. Deste modo, também adquiriu habilidades na modelagem de processos operacionais padrões alinhados ao modelo de negócio, aplicação de melhoria contínua a cada ciclo de desenvolvimento, organização da documentação, comunicação interna e externa da empresa, pesquisa e benchmarking do mercado e criação de portfólios de serviço/produto de clientes do meio acadêmico.</p>
-									<ul class="actions">
-										<li><a href="sobre.html" class="button next">Saiba mais</a></li>
-									</ul>
-								</div>
-							</section>
 
 					</div>
 
@@ -117,29 +108,7 @@ logo_href: "blog.html"
 							</form>
 						</section>
 						<section class="split">
-							<section>
-								<div class="contact-method">
-									<span class="icon solid alt fa-envelope"></span>
-									<h3>Email</h3>
-									<a href="mailto:kae.budke@gmail.com">kae.budke@gmail.com</a>
-								</div>
-							</section>
-							<section>
-								<div class="contact-method">
-									<span class="icon solid alt fa-phone"></span>
-									<h3>Telefone</h3>
-									<span>+55 (67) 99262-6362</span>
-								</div>
-							</section>
-							<section>
-								<div class="contact-method">
-									<span class="icon solid alt fa-home"></span>
-									<h3>Atualmente em</h3>
-									<span>Home-Office<br />
-									Campo Grande, MS<br />
-									Brasil</span>
-								</div>
-							</section>
+							{% include contact-details.html %}
 						</section>
 					</div>
 				</section>

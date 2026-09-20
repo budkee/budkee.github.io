@@ -1,7 +1,8 @@
 ---
-title: "Portfólio | Carreira"
-logo_text: "Portfólio"
-logo_subtitle: "de Projetos"
+title: "sobre | kaeu"
+header_class: "alt"
+logo_text: "site"
+logo_subtitle: "kaeu"
 logo_href: "index.html"
 ---
 <!DOCTYPE HTML>
@@ -27,20 +28,43 @@ logo_href: "index.html"
 				<!-- Header + Menu -->
 					{% include header-menu.html %}
 
-				<!-- Main -->
-					<div id="main" class="alt">
+				<section 
+					id="banner" 
+					class="major"
+					style="background-position: center; background-image: url(images/eu_saara_25.JPG); height: 100vh;
+					">
+					<div class="inner">
+						<header class="major">
+							<h2>fluindo pelo espaço-vento que o tempo proporciona por uma realidade (não) projetada pela minha mente</h2>
+						</header>
+						
+					</div>
+				</section>
 
-						<!-- One -->
-							<section id="one">
-								<div class="inner">
-									<header class="major">
-										<h1>Sobre mim</h1>
-									</header>
-									<span class="image main"><img src="images/pic11.jpg" alt="" /></span>
-									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fergiat. Pellentesque in mi eu massa lacinia malesuada et a elit. Donec urna ex, lacinia in purus ac, pretium pulvinar mauris. Curabitur sapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit.</p>
-									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula.</p>
-									<p>Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fersapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit tristique lorem ipsum dolor.</p>
-								</div>
+				
+				<!-- Main -->
+					<div id="main" class="alt" >
+
+						<!-- Sobre mim -->
+							<section id="sobre" class="spotlights">
+								<section>
+									<a href="https://www.instagram.com/mandakaeu/" class="image fit">
+										<img src="images/eu-05_25.jpg" alt="" data-position="center center" />
+									</a>
+								
+									<div class="content">
+										<div class="inner">
+											<header class="major">
+												<h3>um pouco sobre mim...</h3>
+											</header>
+											<p>
+												{% include professional-cult-summary.html %}
+												{% include professional-tech-summary.html %}
+											</p>
+											
+										</div>
+									</div>
+								</section>	
 							</section>
 
 					</div>
@@ -71,29 +95,7 @@ logo_href: "index.html"
 								</form>
 							</section>
 							<section class="split">
-								<section>
-									<div class="contact-method">
-										<span class="icon solid alt fa-envelope"></span>
-										<h3>Email</h3>
-										<a href="#">information@untitled.tld</a>
-									</div>
-								</section>
-								<section>
-									<div class="contact-method">
-										<span class="icon solid alt fa-phone"></span>
-										<h3>Phone</h3>
-										<span>(000) 000-0000 x12387</span>
-									</div>
-								</section>
-								<section>
-									<div class="contact-method">
-										<span class="icon solid alt fa-home"></span>
-										<h3>Address</h3>
-										<span>1234 Somewhere Road #5432<br />
-										Nashville, TN 00000<br />
-										United States of America</span>
-									</div>
-								</section>
+								{% include contact-details.html %}
 							</section>
 						</div>
 					</section>

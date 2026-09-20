@@ -1,0 +1,190 @@
+---
+title: "tecnologia | kaeu"
+header_class: "alt"
+logo_text: "site"
+logo_subtitle: "kaeu"
+logo_href: "index.html"
+---
+<!DOCTYPE HTML>
+<!--
+	Forty by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>{{ page.title | escape }}</title>
+		<meta charset="utf-8"/>
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		{% include head-favicon.html %}
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header + Menu -->
+				<!-- Note: The "styleN" class below should match that of the banner element. -->
+					{% include header-menu.html %}
+
+				<!-- Banner -->
+				<!-- Note: The "styleN" class below should match that of the header element. -->
+					<section 
+						id="banner" 
+						class="major"
+						style="background-position: center; background-image: url(images/luca-bravo-tech-unsplash.jpg); 
+						height: 100vh;
+						">
+						<div class="inner">
+							<header class="major">
+								<h1>Desenvolvedor Web</h1>
+							</header>
+							<div class="content">
+								<p>conheça um pouco sobre a minha história e envolvimento na área</p>
+								<ul class="actions">
+									<li><a href="https://canva.link/hvcuthwc8lw75rz" class="button">Baixar CV</a></li>
+									<li><a href="#projetos" class="button next scrolly">projetos</a></li>
+									<li><a href="#contact" class="button next scrolly">Fazer um orçamento</a></li>
+								</ul>
+							</div>
+						</div>
+					</section>
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- Resumo -->
+							<section id="resumo">
+								<div class="inner">
+									<header class="major">
+										<h2>Resumo</h2>
+									</header>
+									<span class="image left"><img src="images/educomp26-1.jpg" alt="" style=""/></span>{% include professional-tech-summary.html %}
+								</div>
+							</section>
+
+						<!-- Experiências -->
+							<section id="experiencias" class="spotlights">
+								<section>
+									<a href="" class="image">
+										<img src="images/pic08.jpg" alt="" data-position="center center" />
+									</a>
+									<div class="content">
+										<div class="inner">
+											
+										</div>
+									</div>
+								</section>
+								<section>
+									<a href="" class="image">
+										<img src="images/pic09.jpg" alt="" data-position="top center"/>
+									</a>
+									<div class="content">
+										<div class="inner">
+											
+										</div>
+									</div>
+								</section>
+								<section>
+									<a href="" class="image">
+										<img src="images/pic10.jpg" alt="" data-position="25% 25%" />
+									</a>
+									<div class="content">
+										<div class="inner">
+											<header class="major">
+												<h3></h3>
+											</header>
+											<p></p>
+											
+										</div>
+									</div>
+								</section>
+							</section>
+
+						<!-- Certificados -->
+							<section id="cursos-certificados">
+								<div class="inner">
+									<header class="major">
+										<h2>Certificados</h2>
+									</header>
+									<h3>Google Skills</h3>
+									<h4>Gemini Enterprise Application</h4>
+									<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="aacad322-9a24-4919-a2f1-ba75acd502a5" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+								</div>
+							</section>
+						
+						<!-- Projetos -->
+							<section id="projetos" class="spotlights">
+								<div class="inner">
+									<header class="major">
+										<h2>Projetos</h2>
+									</header>
+									<p>Aqui você vai encontrar uma seleção dos meus projetos mais interessantes. Sinta-se à vontade para explorar e conhecer mais sobre cada um deles.</p>
+								</div>
+								<section>
+									<a href="https://github.com/budkee/news_on_weather" class="image">
+										<img src="images/projetos/news-on-weather.png" alt="" data-position="center" />
+									</a>
+									<div class="content">
+										<div class="inner">
+											<header class="major">
+												<h3>News on Weather</h3>
+												<p>Aplicação web para exibição de notícias meteorológicas em tempo real com o envio de emails aos usuários que se inscreverem.</p>
+											</header>
+											<p>Neste projeto pude aplicar meus conhecimentos em desenvolvimento web e desenho do domínio da aplicação por meio do Domain-Driven Design (DDD), utilizando tecnologias como HTML, Tailwind CSS e JavaScript. Além disso, foi possível compreender o uso e a integração de APIs para criação de um serviço web por meio da arquitetura de microsserviços. Outro ponto de aprendizagem foi a facilidade ao utilizar o Swagger para documentação e testes da API.</p>
+										</div>
+									</div>
+								</section>
+							</section>
+
+					</div>
+
+				<!-- Contact -->
+					<section id="contact">
+						<div class="inner">
+							<section>
+								<form method="post" action="#">
+									<div class="fields">
+										<div class="field half">
+											<label for="name">Nome</label>
+											<input type="text" name="name" id="name" />
+										</div>
+										<div class="field half">
+											<label for="email">Email</label>
+											<input type="text" name="email" id="email" />
+										</div>
+										<div class="field">
+											<label for="message">Mensagem</label>
+											<textarea name="message" id="message" rows="6"></textarea>
+										</div>
+									</div>
+									<ul class="actions">
+										<li><input type="submit" value="Enviar" class="primary" /></li>
+										<li><input type="reset" value="Limpar" /></li>
+									</ul>
+								</form>
+							</section>
+							<section class="split">
+								{% include contact-details.html %}
+							</section>
+						</div>
+					</section>
+
+				<!-- Footer -->
+					{% include site-footer.html %}
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>

@@ -286,6 +286,13 @@
 				event.preventDefault();
 				event.stopPropagation();
 
+				// Open navigation links in a separate, protected tab.
+				if (this.target === '_blank') {
+					window.open(href, '_blank', 'noopener,noreferrer');
+					$menu._hide();
+					return;
+				}
+
 				// Hide.
 					$menu._hide();
 
@@ -331,5 +338,11 @@
 						$menu._hide();
 
 			});
+
+	// Open external links in a new tab, excluding internal site links and navigation.
+	$('a[href]').not('[href^="#"]').not('[href^="/"]').not('[href*="budkee.github.io"]').not('.logo').attr({
+		target: '_blank',
+		rel: 'noopener noreferrer'
+	});
 
 })(jQuery);
