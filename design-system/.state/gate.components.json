@@ -1,0 +1,73 @@
+{
+  "artifact": "components",
+  "tokens_sha256": "44a9cd3533d0995edaa8c11d0958d0c8bf6cff38172edcd08e1d2549e1e4218b",
+  "critic_run": "2026-12-14T13:04:09.925Z",
+  "reviewed_by": "design-critic (fase F2 — spec, sem implementação)",
+  "findings": {
+    "blocker": 2,
+    "major": 3,
+    "minor": 4,
+    "note": 2
+  },
+  "notes": [
+    "Tokens extraídos e verificados automaticamente (schema, contraste, órfãos), mas ainda não revisados pelo design-critic. O gate abre quando o crítico rodar a rubrica da F1 e assinar reviewed_by."
+  ],
+  "pass": false,
+  "items": [
+    {
+      "severity": "blocker",
+      "where": "components/button.md, components/tiles.md",
+      "issue": "focus-visible não implementado no CSS (só hover/active). Afeta todos os interativos."
+    },
+    {
+      "severity": "blocker",
+      "where": "components/form.md + audit A02/A11",
+      "issue": "form de contato publica um canal quebrado: action=\"#\" e placeholder com contraste 1.85:1. Não é só spec; é comportamento."
+    },
+    {
+      "severity": "major",
+      "where": "components/header-menu.md",
+      "issue": "toggle é <a href=\"#menu\">, não <button>; sem aria-current; sem trap de foco declarado."
+    },
+    {
+      "severity": "major",
+      "where": "components/tiles.md",
+      "issue": "overlay por nth-child com accent1..6 ainda é o contrato real. A migração para classe explícita (.tile--cultural/--interactive) precisa acontecer na F3."
+    },
+    {
+      "severity": "major",
+      "where": "components/page-banner.md",
+      "issue": "texto sobre foto sem scrim garantido; o overlay atual é opacidade sobre a imagem inteira, não um scrim de contraste."
+    },
+    {
+      "severity": "minor",
+      "where": "components/form.md",
+      "issue": "email usa type=\"text\"; reset sem valor."
+    },
+    {
+      "severity": "minor",
+      "where": "components/contact-method.md",
+      "issue": "ícone decorativo sem aria-hidden=\"true\"."
+    },
+    {
+      "severity": "minor",
+      "where": "components/tiles.md",
+      "issue": "link duplicado (h3>a + a.link.primary) cria dois tab stops para o mesmo destino."
+    },
+    {
+      "severity": "minor",
+      "where": "components/footer.md",
+      "issue": "copyright ainda usa fg-light no SCSS; spec já aponta fg.muted."
+    },
+    {
+      "severity": "note",
+      "where": "components/button.md",
+      "issue": "loading existe na spec mas não no CSS/JS; não implementar sem caso real."
+    },
+    {
+      "severity": "note",
+      "where": "components/page-banner.md",
+      "issue": "height 100vh + zoom 200% pode cortar conteúdo; validar na implementação."
+    }
+  ]
+}

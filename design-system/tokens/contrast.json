@@ -1,0 +1,13 @@
+{
+  "$description": "Pares que o contraste é obrigado a verificar. min = 4.5 para texto normal (WCAG 1.4.3 AA), 3.0 para texto grande e componentes de UI (1.4.11).",
+  "pairs": [
+    { "fg": "color.fg.default", "bg": "color.bg.canvas", "min": 4.5, "note": "texto padrão" },
+    { "fg": "color.fg.muted", "bg": "color.bg.canvas", "min": 4.5, "note": "texto secundário / rodapé" },
+    { "fg": "color.fg.muted", "bg": "color.bg.raised", "min": 4.5, "note": "texto secundário em superfície elevada" },
+    { "fg": "color.accent.interactive", "bg": "color.bg.canvas", "min": 4.5, "note": "link e foco" },
+    { "fg": "color.accent.cultural", "bg": "color.bg.canvas", "min": 4.5, "note": "ênfase editorial" },
+    { "fg": "color.accent.cultural", "bg": "color.bg.raised", "min": 4.5, "note": "ênfase editorial em superfície elevada" },
+    { "fg": "color.bg.canvas", "bg": "color.accent.interactive", "min": 4.5, "note": "texto sobre botão ciano" },
+    { "fg": "color.bg.canvas", "bg": "color.accent.cultural", "min": 4.5, "note": "texto sobre botão areia" }
+  ]
+}

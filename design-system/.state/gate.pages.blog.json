@@ -1,0 +1,35 @@
+{
+  "artifact": "pages/blog",
+  "tokens_sha256": "44a9cd3533d0995edaa8c11d0958d0c8bf6cff38172edcd08e1d2549e1e4218b",
+  "critic_run": "2026-12-14T13:11:10.753657+00:00",
+  "reviewed_by": "design-critic (fase F3 — spec, sem implementação)",
+  "findings": {
+    "blocker": 2,
+    "major": 2,
+    "minor": 2,
+    "note": 1
+  },
+  "items": [
+    {
+      "severity": "blocker",
+      "where": "pages/blog.md",
+      "issue": "A09 banner inline; A03 viewport."
+    },
+    {
+      "severity": "blocker",
+      "where": "pages/blog.md",
+      "issue": "A11 form sem endpoint."
+    },
+    {
+      "severity": "major",
+      "where": "pages/blog.md",
+      "issue": "Fallback de imagem pic01.jpg precisa existir; alt de post sem campo próprio."
+    },
+    {
+      "severity": "major",
+      "where": "pages/blog.md",
+      "issue": "Título \"escritos\" vs nav \"Blog\" inconsistente."
+    }
+  ],
+  "pass": false
+}

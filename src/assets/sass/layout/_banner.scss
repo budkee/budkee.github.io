@@ -9,14 +9,14 @@
 
 	#banner {
 		@include vendor('align-items', 'center');
-		@include vendor('background-image', 'url("../../images/banner.jpg")');
 		@include vendor('display', 'flex');
 		@include padding(4em, 0, (2em, 0, 0, 0));
-		
+
+		background-image: var(--banner-image, url("../../images/banner.jpg"));
 		background-attachment: fixed;
-		background-position: 50% 75%;
+		background-position: center;
 		background-repeat: no-repeat;
-		background-size: center;
+		background-size: cover;
 		border-bottom: 0 !important;
 		cursor: default;
 		height: 80vh;
@@ -103,6 +103,12 @@
 
 			&.alt {
 				opacity: 0.75;
+			}
+		}
+
+		&.has-image {
+			&:after {
+				background-color: _palette(bg);
 			}
 		}
 

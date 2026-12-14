@@ -1,41 +1,18 @@
 ---
+layout: default
 title: "sobre | kaeu"
 header_class: "alt"
 logo_text: "site"
 logo_subtitle: "kaeu"
 logo_href: "index.html"
 ---
-<!DOCTYPE HTML>
-<!--
-	Forty by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>{{ page.title | escape }}</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		{% include head-favicon.html %}
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
 
-		<!-- Wrapper -->
-			<div id="wrapper">
 
-				<!-- Header + Menu -->
-					{% include header-menu.html %}
-
-				<section 
-					id="banner" 
-					class="major"
-					style="background-position: center; background-image: url(images/eu_saara_25.JPG); height: 100vh;
-					">
+				<section id="banner" class="major has-image" style="--banner-image: url('images/eu_saara_25.JPG');">
 					<div class="inner">
 						<header class="major">
-							<h2>fluindo pelo espaço-vento que o tempo proporciona por uma realidade (não) projetada pela minha mente</h2>
+							<h1>Sobre</h1>
+							<p>fluindo pelo espaço-vento que o tempo proporciona por uma realidade (não) projetada pela minha mente</p>
 						</header>
 						
 					</div>
@@ -49,7 +26,7 @@ logo_href: "index.html"
 							<section id="sobre" class="spotlights">
 								<section>
 									<a href="https://www.instagram.com/mandakaeu/" class="image fit">
-										<img src="images/eu-05_25.jpg" alt="" data-position="center center" />
+										<img src="images/eu-05_25.jpg" alt="Retrato de Kaê" data-position="center center" />
 									</a>
 								
 									<div class="content">
@@ -69,50 +46,4 @@ logo_href: "index.html"
 
 					</div>
 
-				<!-- Contact -->
-					<section id="contact">
-						<div class="inner">
-							<section>
-								<form method="post" action="#">
-									<div class="fields">
-										<div class="field half">
-											<label for="name">Name</label>
-											<input type="text" name="name" id="name" />
-										</div>
-										<div class="field half">
-											<label for="email">Email</label>
-											<input type="text" name="email" id="email" />
-										</div>
-										<div class="field">
-											<label for="message">Message</label>
-											<textarea name="message" id="message" rows="6"></textarea>
-										</div>
-									</div>
-									<ul class="actions">
-										<li><input type="submit" value="Send Message" class="primary" /></li>
-										<li><input type="reset" value="Clear" /></li>
-									</ul>
-								</form>
-							</section>
-							<section class="split">
-								{% include contact-details.html %}
-							</section>
-						</div>
-					</section>
-
-				<!-- Footer -->
-					{% include site-footer.html %}
-
-			</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
-</html>
+{% include contact-section.html %}

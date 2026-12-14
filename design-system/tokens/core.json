@@ -1,0 +1,58 @@
+{
+  "$description": "Primitivas extraídas de src/assets/sass/libs/_vars.scss. Não usar diretamente em componentes — sempre via semantic.json.",
+  "color": {
+    "navy": {
+      "900": { "$type": "color", "$value": "#242943", "$description": "Fundo canônico do site (Forty bg)." },
+      "850": { "$type": "color", "$value": "#2a2f4a", "$description": "Fundo elevado (bg-alt)." }
+    },
+    "white": {
+      "$type": "color",
+      "$value": "#ffffff",
+      "$description": "Texto primário."
+    },
+    "cyan": {
+      "400": { "$type": "color", "$value": "#9bf1ff", "$description": "Accent interativo. 11.15:1 sobre navy.900." }
+    },
+    "sand": {
+      "400": { "$type": "color", "$value": "#e7b788", "$description": "Accent de identidade cultural. 7.82:1 sobre navy.900." }
+    }
+  },
+  "font": {
+    "family": {
+      "sans": { "$type": "fontFamily", "$value": ["Source Sans Pro", "Helvetica", "sans-serif"] },
+      "mono": { "$type": "fontFamily", "$value": ["Courier New", "monospace"] }
+    },
+    "weight": {
+      "regular": { "$type": "fontWeight", "$value": 300 },
+      "bold": { "$type": "fontWeight", "$value": 600 }
+    },
+    "tracking": {
+      "base": { "$type": "dimension", "$value": "0.025em" },
+      "wide": { "$type": "dimension", "$value": "0.25em" }
+    }
+  },
+  "size": {
+    "radius": {
+      "md": { "$type": "dimension", "$value": "4px" }
+    },
+    "control": {
+      "height": { "$type": "dimension", "$value": "2.75em" }
+    },
+    "measure": {
+      "inner": { "$type": "dimension", "$value": "65em" }
+    },
+    "space": {
+      "xs": { "$type": "dimension", "$value": "0.5em" },
+      "sm": { "$type": "dimension", "$value": "1em" },
+      "md": { "$type": "dimension", "$value": "2em" },
+      "lg": { "$type": "dimension", "$value": "4em" }
+    }
+  },
+  "motion": {
+    "duration": {
+      "fast": { "$type": "duration", "$value": "0.2s" },
+      "menu": { "$type": "duration", "$value": "0.35s" },
+      "banner": { "$type": "duration", "$value": "2.5s" }
+    }
+  }
+}

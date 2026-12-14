@@ -1,0 +1,40 @@
+{
+  "artifact": "pages/home",
+  "tokens_sha256": "44a9cd3533d0995edaa8c11d0958d0c8bf6cff38172edcd08e1d2549e1e4218b",
+  "critic_run": "2026-12-14T13:11:10.753657+00:00",
+  "reviewed_by": "design-critic (fase F3 — spec, sem implementação)",
+  "findings": {
+    "blocker": 2,
+    "major": 3,
+    "minor": 3,
+    "note": 1
+  },
+  "items": [
+    {
+      "severity": "blocker",
+      "where": "pages/home.md",
+      "issue": "A09 banner inline + sem scrim garantido; A03 user-scalable=no."
+    },
+    {
+      "severity": "blocker",
+      "where": "pages/home.md",
+      "issue": "A11 form action=\"#\" publica canal quebrado."
+    },
+    {
+      "severity": "major",
+      "where": "pages/home.md",
+      "issue": "A05 alt=\"\" nos 6 tiles."
+    },
+    {
+      "severity": "major",
+      "where": "pages/home.md",
+      "issue": "Tiles dependem de accent1..6 por nth-child (A01)."
+    },
+    {
+      "severity": "major",
+      "where": "pages/home.md",
+      "issue": "CTA \"Contato\" rola para form quebrado."
+    }
+  ],
+  "pass": false
+}

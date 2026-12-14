@@ -254,24 +254,45 @@
 
 		};
 
+		var $menuToggle = $('a[href="#menu"]').not('.close');
+
+		$menu._sync = function(moveFocus) {
+			var open = $body.hasClass('is-menu-visible');
+			$menuToggle.attr('aria-expanded', open ? 'true' : 'false');
+			$menu.attr('aria-hidden', open ? 'false' : 'true');
+			if (!moveFocus) return;
+			if (open) {
+				var $first = $menu.find('a:visible').first();
+				if ($first.length) $first.focus();
+			} else {
+				$menuToggle.first().focus();
+			}
+		};
+
 		$menu._show = function() {
 
-			if ($menu._lock())
+			if ($menu._lock()) {
 				$body.addClass('is-menu-visible');
+				$menu._sync(true);
+			}
 
 		};
 
 		$menu._hide = function() {
 
-			if ($menu._lock())
+			if ($menu._lock()) {
 				$body.removeClass('is-menu-visible');
+				$menu._sync(true);
+			}
 
 		};
 
 		$menu._toggle = function() {
 
-			if ($menu._lock())
+			if ($menu._lock()) {
 				$body.toggleClass('is-menu-visible');
+				$menu._sync(true);
+			}
 
 		};
 
@@ -311,9 +332,12 @@
 				event.preventDefault();
 
 				$body.removeClass('is-menu-visible');
+				$menu._sync(true);
 
 			})
-			.append('<a class="close" href="#menu">Close</a>');
+			.append('<a class="close" href="#menu" aria-label="Fechar menu">Close</a>');
+
+		$menu._sync(false);
 
 		$body
 			.on('click', 'a[href="#menu"]', function(event) {
@@ -336,6 +360,21 @@
 				// Hide on escape.
 					if (event.keyCode == 27)
 						$menu._hide();
+
+				// Trap focus inside menu when open.
+					if (event.keyCode == 9 && $body.hasClass('is-menu-visible')) {
+						var $focusables = $menu.find('a:visible');
+						if ($focusables.length === 0) return;
+						var first = $focusables[0];
+						var last = $focusables[$focusables.length - 1];
+						if (event.shiftKey && document.activeElement === first) {
+							event.preventDefault();
+							last.focus();
+						} else if (!event.shiftKey && document.activeElement === last) {
+							event.preventDefault();
+							first.focus();
+						}
+					}
 
 			});
 

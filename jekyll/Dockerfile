@@ -1,7 +1,6 @@
-# Última atualização: 03/08/24
-# Imagem adaptada de: https://githucb.com/BretFisher/jekyll-serve/blob/main/Dockerfile
+# Imagem adaptada de: https://github.com/BretFisher/jekyll-serve/blob/main/Dockerfile
 
-FROM ruby:3.3.4-slim-bullseye AS jekyll
+FROM ruby:3.3-slim-bookworm AS jekyll
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     build-essential \
@@ -25,7 +24,7 @@ CMD [ "--help" ]
 
 # build from the image we just built with different metadata
 FROM jekyll AS jekyll-serve
-    
+
 # on every container start, check if Gemfile exists and warn if it's missing
 ENTRYPOINT [ "docker-entrypoint.sh" ]
 

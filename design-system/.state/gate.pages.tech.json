@@ -1,0 +1,50 @@
+{
+  "artifact": "pages/tech",
+  "tokens_sha256": "44a9cd3533d0995edaa8c11d0958d0c8bf6cff38172edcd08e1d2549e1e4218b",
+  "critic_run": "2026-12-14T13:11:10.753657+00:00",
+  "reviewed_by": "design-critic (fase F3 — spec, sem implementação)",
+  "findings": {
+    "blocker": 3,
+    "major": 4,
+    "minor": 3,
+    "note": 1
+  },
+  "items": [
+    {
+      "severity": "blocker",
+      "where": "pages/tech.md",
+      "issue": "A10 #estudos aninhado em #experiencias, img src=\"\" e conteúdo vazio."
+    },
+    {
+      "severity": "blocker",
+      "where": "pages/tech.md",
+      "issue": "A11 CTA \"Fazer um orçamento\" leva a form action=\"#\"."
+    },
+    {
+      "severity": "blocker",
+      "where": "pages/tech.md",
+      "issue": "A03/A09 viewport + banner inline."
+    },
+    {
+      "severity": "major",
+      "where": "pages/tech.md",
+      "issue": "A05 alt=\"\" em imagens de projeto/experiência."
+    },
+    {
+      "severity": "major",
+      "where": "pages/tech.md",
+      "issue": "A06 proporções diferentes no mesmo spotlight."
+    },
+    {
+      "severity": "major",
+      "where": "pages/tech.md",
+      "issue": "A08 news-on-weather.png 381K PNG."
+    },
+    {
+      "severity": "major",
+      "where": "pages/tech.md",
+      "issue": "Embed Credly sem fallback/sem título declarativo."
+    }
+  ],
+  "pass": false
+}

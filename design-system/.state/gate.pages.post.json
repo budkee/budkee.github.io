@@ -1,0 +1,30 @@
+{
+  "artifact": "pages/post",
+  "tokens_sha256": "44a9cd3533d0995edaa8c11d0958d0c8bf6cff38172edcd08e1d2549e1e4218b",
+  "critic_run": "2026-12-14T13:11:10.753657+00:00",
+  "reviewed_by": "design-critic (fase F3 — spec, sem implementação)",
+  "findings": {
+    "blocker": 1,
+    "major": 2,
+    "minor": 2,
+    "note": 1
+  },
+  "items": [
+    {
+      "severity": "blocker",
+      "where": "pages/post.md",
+      "issue": "A12 layout repete esqueleto HTML; migração pendente (também afeta consistência global)."
+    },
+    {
+      "severity": "major",
+      "where": "pages/post.md",
+      "issue": "Sem navegação de volta/adjacência de posts."
+    },
+    {
+      "severity": "major",
+      "where": "pages/post.md",
+      "issue": "page.image alt fixo no título; falta image_alt."
+    }
+  ],
+  "pass": false
+}

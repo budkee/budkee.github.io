@@ -65,6 +65,12 @@
 				z-index: 4;
 			}
 
+			.link.primary:focus-visible,
+			a:focus-visible {
+				outline: 2px solid _palette(highlight);
+				outline-offset: 4px;
+			}
+
 			&:before {
 				@include vendor('transition', 'opacity 0.5s ease');
 				bottom: 0;

@@ -1,3 +1,5 @@
+@import '../tokens';
+
 // Misc.
 	$misc: (
 		z-index-base:		10000
@@ -30,18 +32,27 @@
 
 // Palette.
 	$palette: (
-		bg:					#242943,
-		bg-alt:				#2a2f4a,
-		fg:					#ffffff,
+		bg:					t('color.bg.canvas'),
+		bg-alt:				t('color.bg.raised'),
+		fg:					t('color.fg.default'),
+		// ! legado — ver design-system/audit/inventory.md (A01/A02)
 		fg-bold:			#ffffff,
+		// ! legado — ver design-system/audit/inventory.md (A01/A02)
 		fg-light:			rgba(244,244,255,0.2),
+		// ! legado — ver design-system/audit/inventory.md (A01/A02)
 		border:				rgba(212,212,255,0.1),
+		// ! legado — ver design-system/audit/inventory.md (A01/A02)
 		border-bg:			rgba(212,212,255,0.035),
-		highlight:			#9bf1ff,
+		highlight:			t('color.accent.interactive'),
+		// ! legado — ver design-system/audit/inventory.md (A01/A02)
 		accent1:			#6fc3df,
+		// ! legado — ver design-system/audit/inventory.md (A01/A02)
 		accent2:			#8d82c4,
+		// ! legado — ver design-system/audit/inventory.md (A01/A02)
 		accent3:			#ec8d81,
-		accent4:			#e7b788,
+		accent4:			t('color.accent.cultural'),
+		// ! legado — ver design-system/audit/inventory.md (A01/A02)
 		accent5:			#8ea9e8,
+		// ! legado — ver design-system/audit/inventory.md (A01/A02)
 		accent6:			#87c5a4
 	);

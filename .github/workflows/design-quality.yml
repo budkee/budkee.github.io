@@ -1,0 +1,52 @@
+name: design-quality
+
+on:
+  push:
+    paths:
+      - "design-system/**"
+      - "src/assets/sass/**"
+      - "src/assets/css/tokens.css"
+  pull_request:
+    paths:
+      - "design-system/**"
+      - "src/assets/sass/**"
+      - "src/assets/css/tokens.css"
+
+jobs:
+  tokens:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Regenerar saídas e falhar se estiverem desatualizadas
+        run: |
+          node design-system/scripts/build-tokens.mjs
+          if ! git diff --quiet -- src/assets/sass/_tokens.scss src/assets/css/tokens.css design-system/tokens/resolved.json; then
+            echo "::error::Tokens gerados estão desatualizados. Rode build-tokens.mjs e commite o resultado."
+            git --no-pager diff --stat -- src/assets/sass/_tokens.scss src/assets/css/tokens.css design-system/tokens/resolved.json
+            exit 1
+          fi
+
+      - name: Validar schema
+        run: node design-system/scripts/validate-tokens.mjs
+
+      - name: Validar contraste
+        run: node design-system/scripts/contrast.mjs
+
+      - name: Validar órfãos e drift do mapa legado
+        run: node design-system/scripts/orphans.mjs
+
+      - name: Gate bloqueante
+        run: node design-system/scripts/gate.mjs tokens
+
+      - name: Proibir estilo inline nas páginas (aviso até a F3)
+        run: |
+          if grep -rn 'style="' src/*.html src/_layouts src/_includes 2>/dev/null; then
+            echo "::warning::style= inline encontrado. Dívida A09; vira erro no fim da F3."
+          else
+            echo "sem style= inline"
+          fi

@@ -46,6 +46,12 @@
 		}
 	}
 
+	:focus-visible {
+		outline: 2px solid _palette(highlight);
+		outline-offset: 3px;
+	}
+
+
 	strong, b {
 		color: _palette(fg-bold);
 		font-weight: _font(weight-bold);

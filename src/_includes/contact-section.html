@@ -1,0 +1,30 @@
+				<!-- Contact -->
+				<section id="contact">
+					<div class="inner">
+						<section>
+							<form method="post" action="{{ site.contact_form_action | default: '#' }}">
+								<div class="fields">
+									<div class="field half">
+										<label for="name">Nome</label>
+										<input type="text" name="name" id="name" autocomplete="name" required />
+									</div>
+									<div class="field half">
+										<label for="email">Email</label>
+										<input type="email" name="email" id="email" autocomplete="email" required />
+									</div>
+									<div class="field">
+										<label for="message">Mensagem</label>
+										<textarea name="message" id="message" rows="6" required></textarea>
+									</div>
+								</div>
+								<ul class="actions">
+									<li><input type="submit" value="Enviar" class="primary" /></li>
+									<li><input type="reset" value="Limpar" /></li>
+								</ul>
+							</form>
+						</section>
+						<section class="split">
+							{% include contact-details.html %}
+						</section>
+					</div>
+				</section>

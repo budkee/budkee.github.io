@@ -1,42 +1,16 @@
 ---
+layout: default
 title: "tecnologia | kaeu"
 header_class: "alt"
 logo_text: "site"
 logo_subtitle: "kaeu"
 logo_href: "index.html"
 ---
-<!DOCTYPE HTML>
-<!--
-	Forty by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>{{ page.title | escape }}</title>
-		<meta charset="utf-8"/>
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		{% include head-favicon.html %}
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
 
-		<!-- Wrapper -->
-			<div id="wrapper">
-
-				<!-- Header + Menu -->
-				<!-- Note: The "styleN" class below should match that of the banner element. -->
-					{% include header-menu.html %}
 
 				<!-- Banner -->
 				<!-- Note: The "styleN" class below should match that of the header element. -->
-					<section 
-						id="banner" 
-						class="major"
-						style="background-position: center; background-image: url(images/luca-bravo-tech-unsplash.jpg); 
-						height: 100vh;
-						">
+					<section id="banner" class="major has-image" style="--banner-image: url('images/luca-bravo-tech-unsplash.jpg');">
 						<div class="inner">
 							<header class="major">
 								<h1>Desenvolvedor Web</h1>
@@ -61,47 +35,43 @@ logo_href: "index.html"
 									<header class="major">
 										<h2>Resumo</h2>
 									</header>
-									<span class="image left"><img src="images/educomp26-1.jpg" alt="" style=""/></span>{% include professional-tech-summary.html %}
+									<span class="image left"><img src="images/educomp26-1.jpg" alt="Kaê no EduComp 2026" /></span>{% include professional-tech-summary.html %}
 								</div>
 							</section>
 
 						<!-- Experiências -->
 							<section id="experiencias" class="spotlights">
+								<!-- CompassUOL -->
 								<section>
 									<a href="" class="image">
-										<img src="images/pic08.jpg" alt="" data-position="center center" />
-									</a>
-									<div class="content">
-										<div class="inner">
-											
-										</div>
-									</div>
-								</section>
-								<section>
-									<a href="" class="image">
-										<img src="images/pic09.jpg" alt="" data-position="top center"/>
-									</a>
-									<div class="content">
-										<div class="inner">
-											
-										</div>
-									</div>
-								</section>
-								<section>
-									<a href="" class="image">
-										<img src="images/pic10.jpg" alt="" data-position="25% 25%" />
+										<img src="./images/tech/compassuol.jpg" alt="Logo/identidade da Compass UOL" data-position="center center" />
 									</a>
 									<div class="content">
 										<div class="inner">
 											<header class="major">
-												<h3></h3>
+												<h3>CompassUOL | 2023</h3>
+												<p>Engenheiro de Dados</p>
 											</header>
-											<p></p>
-											
+											<p>Participei da trilha de Aprendizagem em Engenharia de Dados pelo Programa de Bolsas em parceria entre a UFMS e CompassUOL. Apliquei conceitos da área de Análise de Dados em Big Data, processos de Extração, Carregamento e Transformação de Dados (ELT/ETL), utilizando ferramentas PySpark, serviços da AWS (Lambda, S3, IAM, SDK em Python e CLI), Linux, Docker, Jupyter Notebook e Pandas. Também pude vivenciar a rotina de um time de desenvolvimento ágil o que me forneceu um entendimento nítido entre o modelo de trabalho tradicionalista e o agilista.</p>
 										</div>
 									</div>
 								</section>
-							</section>
+								<!-- Dual Link: Conectando Soluções -->
+								<section>
+									<a href="" class="image">
+									<img src="./images/tech/duallink.jpg" alt="Tela do projeto Dual Link" data-position="top center"/>
+									</a>
+									<div class="content">
+										<div class="inner">
+											<header class="major">
+												<h3>Dual Link: Conectando Soluções | 2021 a 2023</h3>
+												<p>Desenvolvedor Web e Co-Founder</p>
+											</header>
+											<p>Atuando como bolsista pelo cnpq, desenvolvi as atividades e projetos da empresa, através da construção da lógica do negócio, exploração do estado-da-arte em P&D de um determinado domínio de mercado. Criei a presença digital da startup, envolvendo a criação de redes sociais e conteúdo, landing page para direcionamento de fluxo de campanhas de marketing, otimização dos mecanismos de busca do Google, gerenciamento de domínios digitais, entre outras atividades necessárias para consolidação digital. Gerenciei e atribui as atividades administrativas e comunicação interna com os colaboradores e clientes da empresa. Foi neste período que teve seu primeiro contato com submissão de projetos por editais públicos.</p>
+										</div>
+									</div>
+								</section>
+
 
 						<!-- Certificados -->
 							<section id="cursos-certificados">
@@ -125,7 +95,7 @@ logo_href: "index.html"
 								</div>
 								<section>
 									<a href="https://github.com/budkee/news_on_weather" class="image">
-										<img src="images/projetos/news-on-weather.png" alt="" data-position="center" />
+										<img src="images/projetos/news-on-weather.png" alt="Interface do projeto News on Weather" data-position="center" />
 									</a>
 									<div class="content">
 										<div class="inner">
@@ -141,50 +111,4 @@ logo_href: "index.html"
 
 					</div>
 
-				<!-- Contact -->
-					<section id="contact">
-						<div class="inner">
-							<section>
-								<form method="post" action="#">
-									<div class="fields">
-										<div class="field half">
-											<label for="name">Nome</label>
-											<input type="text" name="name" id="name" />
-										</div>
-										<div class="field half">
-											<label for="email">Email</label>
-											<input type="text" name="email" id="email" />
-										</div>
-										<div class="field">
-											<label for="message">Mensagem</label>
-											<textarea name="message" id="message" rows="6"></textarea>
-										</div>
-									</div>
-									<ul class="actions">
-										<li><input type="submit" value="Enviar" class="primary" /></li>
-										<li><input type="reset" value="Limpar" /></li>
-									</ul>
-								</form>
-							</section>
-							<section class="split">
-								{% include contact-details.html %}
-							</section>
-						</div>
-					</section>
-
-				<!-- Footer -->
-					{% include site-footer.html %}
-
-			</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
-</html>
+{% include contact-section.html %}

@@ -68,11 +68,13 @@ Forty_README.md
 # Domain
 CNAME
 
-# GitHub
-.github
-
 # Node
 node_modules/
 npm-debug.log
 
+# Jekyll build output
 _site/
+.jekyll-metadata
+# Design QA baselines (screenshots locais)
+design-system/.state/baseline/
+design-system/.state/shots-current/

@@ -105,6 +105,11 @@
 			border-color: _palette(highlight);
 			box-shadow: 0 0 0 2px _palette(highlight);
 		}
+
+		&:focus-visible {
+			outline: 2px solid _palette(highlight);
+			outline-offset: 2px;
+		}
 	}
 
 	select {
@@ -214,21 +219,21 @@
 	}
 
 	::-webkit-input-placeholder {
-		color: _palette(fg-light) !important;
+		color: rgba(_palette(fg), 0.7) !important;
 		opacity: 1.0;
 	}
 
 	:-moz-placeholder {
-		color: _palette(fg-light) !important;
+		color: rgba(_palette(fg), 0.7) !important;
 		opacity: 1.0;
 	}
 
 	::-moz-placeholder {
-		color: _palette(fg-light) !important;
+		color: rgba(_palette(fg), 0.7) !important;
 		opacity: 1.0;
 	}
 
 	:-ms-input-placeholder {
-		color: _palette(fg-light) !important;
+		color: rgba(_palette(fg), 0.7) !important;
 		opacity: 1.0;
 	}

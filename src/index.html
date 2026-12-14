@@ -1,41 +1,17 @@
 ---
+layout: default
 title: "portfólio | kaeu"
 header_class: "alt"
 logo_text: "site"
 logo_subtitle: "kaeu"
 logo_href: "index.html"
+extra_scripts:
+  - /assets/js/title-switcher.js
 ---
-<!DOCTYPE HTML>
-<!--
-	Forty by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>{{ page.title | escape }}</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		{% include head-favicon.html %}
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
 
-		<!-- Wrapper -->
-			<div id="wrapper">
-
-				<!-- Header + Menu -->
-					{% include header-menu.html %}
 
 				<!-- Banner -->
-					<section 
-						id="banner" 
-						class="major" 
-						style="background-position: center;
-    					background-image: url(images/eu-05_25.jpg);
-						height: 100vh;
-						">
+					<section id="banner" class="major has-image" style="--banner-image: url('images/eu-05_25.jpg');">
 						<div class="inner">
 							<header class="major">
 								<h1><span id="dynamic-title">Ooie!</span></h1>
@@ -58,7 +34,7 @@ logo_href: "index.html"
 								<!-- Portfólio | Produção Cultural -->
 								<article>
 									<span class="image">
-										<img src="images/marchatrans26/Créditos_Manu_Komiyama_KPROD-marcha.jpg" alt="" />
+										<img src="images/marchatrans26/Créditos_Manu_Komiyama_KPROD-marcha.jpg" alt="Marcha Trans em Campo Grande, foto de Manu Komiyama/KPROD" />
 									</span>
 									<header class="major">
 										<h3><a href="cultura.html" class="link">Cultura</a></h3>
@@ -68,7 +44,7 @@ logo_href: "index.html"
 								<!-- Portfólio | Dev -->
 								<article>
 									<span class="image">
-										<img src="images/luca-bravo-tech-unsplash.jpg" alt="" />
+										<img src="images/luca-bravo-tech-unsplash.jpg" alt="Mesa com notebook e código em tela" />
 									</span>
 									<header class="major">
 										<h3><a href="tech.html" class="link">Tecnologia</a></h3>
@@ -78,7 +54,7 @@ logo_href: "index.html"
 								<!-- Blog -->
 								<article>
 									<span class="image">
-										<img src="images/viagens/granada-1.jpg" alt="" />
+										<img src="images/viagens/granada-1.jpg" alt="Paisagem em Granada, Espanha" />
 									</span>
 									<header class="major">
 										<h3><a href="blog.html" class="link">repositório de escritos...</a></h3>
@@ -88,7 +64,7 @@ logo_href: "index.html"
 								<!-- Trans no Flow -->
 								<article>
 									<span class="image">
-										<img src="images/tnf/homenagem-alanys.jpg" alt="" />
+										<img src="images/tnf/homenagem-alanys.jpg" alt="Homenagem a Alanys Matheusa no Trans no Flow" />
 									</span>
 									<header class="major">
 										<h3><a href="cultura.html#tnf" class="link">Trans no Flow</a></h3>
@@ -98,7 +74,7 @@ logo_href: "index.html"
 								<!-- Transpor -->
 								<article>
 									<span class="image">
-										<img src="images/transpor/cartaz_liniker25-0.JPG" alt="" />
+										<img src="images/transpor/cartaz_liniker25-0.JPG" alt="Cartaz de evento com Liniker" />
 									</span>
 									<header class="major">
 										<h3><a href="cultura.html#transpor" class="link">Transpor</a></h3>
@@ -108,7 +84,7 @@ logo_href: "index.html"
 								<!-- Ballroom -->
 								<article>
 									<span class="image">
-										<img src="images/ballroom/ecoball26/casa_abril26/foto_casa_abril26.JPG" alt="" />
+										<img src="images/ballroom/ecoball26/casa_abril26/foto_casa_abril26.JPG" alt="Casa de Mandacaru, foto de abril de 2026" />
 									</span>
 									<header class="major">
 										<h3><a href="cultura.html#ballroom" class="link">Mandacaru</a></h3>
@@ -123,7 +99,9 @@ logo_href: "index.html"
 									<header class="major">
 										<h2>um pouco da minha história...</h2>
 									</header>
-								{% include professional-cult-summary.html %}
+								<p>{% include professional-cult-summary.html %}
+								{% include professional-tech-summary.html %}</p>
+
 									<ul class="actions">
 										<li><a href="sobre.html" class="button next">Saiba mais</a></li>
 									</ul>
@@ -132,50 +110,4 @@ logo_href: "index.html"
 
 					</div>
 
-				<!-- Contact -->
-				<section id="contact">
-					<div class="inner">
-						<section>
-							<form method="post" action="#">
-								<div class="fields">
-									<div class="field half">
-										<label for="name">Nome</label>
-										<input type="text" name="name" id="name" />
-									</div>
-									<div class="field half">
-										<label for="email">Email</label>
-										<input type="text" name="email" id="email" />
-									</div>
-									<div class="field">
-										<label for="message">Mensagem</label>
-										<textarea name="message" id="message" rows="6"></textarea>
-									</div>
-								</div>
-								<ul class="actions">
-									<li><input type="submit" value="Enviar" class="primary" /></li>
-									<li><input type="reset" value="Limpar" /></li>
-								</ul>
-							</form>
-						</section>
-						<section class="split">
-							{% include contact-details.html %}
-						</section>
-					</div>
-				</section>
-
-			<!-- Footer -->
-				{% include site-footer.html %}
-
-			</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-			<script src="/assets/js/title-switcher.js"></script>
-	</body>
-</html>
+{% include contact-section.html %}

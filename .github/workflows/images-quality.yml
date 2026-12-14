@@ -1,0 +1,31 @@
+name: Images Quality
+
+on:
+  pull_request:
+    paths:
+      - src/images/**
+      - scripts/optimize_images.py
+  push:
+    branches: ["main"]
+    paths:
+      - src/images/**
+      - scripts/optimize_images.py
+
+jobs:
+  optimize-check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: python -m pip install --upgrade pip pillow
+
+      - name: Validate image optimization
+        run: python scripts/optimize_images.py --check

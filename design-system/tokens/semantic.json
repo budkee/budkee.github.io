@@ -1,0 +1,39 @@
+{
+  "$description": "Camada semântica. É o que componentes e páginas podem usar. Cada valor aponta para uma primitiva em core.json ou é um valor de papel explícito.",
+  "color": {
+    "bg": {
+      "canvas": { "$type": "color", "$value": "{color.navy.900}", "$description": "Fundo base da página." },
+      "raised": { "$type": "color", "$value": "{color.navy.850}", "$description": "Superfície elevada (seções alternadas, tiles)." }
+    },
+    "fg": {
+      "default": { "$type": "color", "$value": "{color.white}", "$description": "Texto primário. 14.25:1 sobre bg.canvas." },
+      "muted": {
+        "$type": "color",
+        "$value": "rgba(255, 255, 255, 0.7)",
+        "$description": "Substitui fg-light (1.85:1). Medido sobre bg.canvas: 7.76:1."
+      }
+    },
+    "border": {
+      "subtle": { "$type": "color", "$value": "rgba(212, 212, 255, 0.1)", "$description": "Borda decorativa de baixo contraste. Nunca é o único indicador de estado." }
+    },
+    "accent": {
+      "interactive": {
+        "$type": "color",
+        "$value": "{color.cyan.400}",
+        "$description": "Apenas interação: link, foco, botão, hover."
+      },
+      "cultural": {
+        "$type": "color",
+        "$value": "{color.sand.400}",
+        "$description": "Apenas identidade editorial/cultural. Nunca em elemento interativo."
+      }
+    },
+    "overlay": {
+      "scrim": {
+        "$type": "color",
+        "$value": "rgba(20, 23, 38, 0.55)",
+        "$description": "Sobre imagem de banner para garantir contraste do texto. Ver ADR 0003."
+      }
+    }
+  }
+}

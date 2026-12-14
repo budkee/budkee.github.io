@@ -1,0 +1,9 @@
+{
+  "$description": "Tema único hoje. O site só tem modo escuro. Este arquivo existe para provar o mecanismo de tema: sobrescreve papéis semânticos, nunca primitivas.",
+  "color": {
+    "bg": {
+      "canvas": { "$type": "color", "$value": "{color.navy.900}" },
+      "raised": { "$type": "color", "$value": "{color.navy.850}" }
+    }
+  }
+}

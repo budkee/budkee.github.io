@@ -1,0 +1,41 @@
+// GERADO por design-system/scripts/build-tokens.mjs. NÃO EDITAR À MÃO.
+// Fonte: design-system/tokens/*.json. Rode `node design-system/scripts/build-tokens.mjs`.
+
+$token: (
+  'color.accent.cultural': #e7b788,
+  'color.accent.interactive': #9bf1ff,
+  'color.bg.canvas': #242943,
+  'color.bg.raised': #2a2f4a,
+  'color.border.subtle': rgba(212, 212, 255, 0.1),
+  'color.cyan.400': #9bf1ff,
+  'color.fg.default': #ffffff,
+  'color.fg.muted': rgba(255, 255, 255, 0.7),
+  'color.navy.850': #2a2f4a,
+  'color.navy.900': #242943,
+  'color.overlay.scrim': rgba(20, 23, 38, 0.55),
+  'color.sand.400': #e7b788,
+  'color.white': #ffffff,
+  'font.family.mono': ('Courier New', monospace),
+  'font.family.sans': ('Source Sans Pro', Helvetica, sans-serif),
+  'font.tracking.base': 0.025em,
+  'font.tracking.wide': 0.25em,
+  'font.weight.bold': 600,
+  'font.weight.regular': 300,
+  'motion.duration.banner': 2.5s,
+  'motion.duration.fast': 0.2s,
+  'motion.duration.menu': 0.35s,
+  'size.control.height': 2.75em,
+  'size.measure.inner': 65em,
+  'size.radius.md': 4px,
+  'size.space.lg': 4em,
+  'size.space.md': 2em,
+  'size.space.sm': 1em,
+  'size.space.xs': 0.5em,
+);
+
+@function t($name) {
+  @if not map-has-key($token, $name) {
+    @error 'Token inexistente: #{$name}';
+  }
+  @return map-get($token, $name);
+}

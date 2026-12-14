@@ -1,0 +1,17 @@
+{
+  "artifact": "tokens",
+  "tokens_sha256": "44a9cd3533d0995edaa8c11d0958d0c8bf6cff38172edcd08e1d2549e1e4218b",
+  "critic_run": null,
+  "reviewed_by": null,
+  "findings": {
+    "blocker": 0,
+    "major": 0,
+    "minor": 0,
+    "note": 1
+  },
+  "items": [],
+  "notes": [
+    "Tokens extraídos e validados automaticamente (schema/contraste/órfãos). Revisão do design-critic pendente."
+  ],
+  "pass": false
+}
